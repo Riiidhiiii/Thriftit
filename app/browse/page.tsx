@@ -7,6 +7,8 @@ import MasonryGrid from '@/components/MasonryGrid';
 import { mockClothingItems, getCategories, getSubcategories } from '@/lib/mockData';
 import { ChevronDown, Sliders, X } from 'lucide-react';
 
+export const dynamic = "force-dynamic";
+
 export default function BrowsePage() {
   const searchParams = useSearchParams();
   const [items, setItems] = useState(mockClothingItems);
